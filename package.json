@@ -1,0 +1,27 @@
+{
+  "name": "apprisk-scanner",
+  "version": "1.0.0",
+  "description": "AppRisk Scanner - File Risk Detection Tool",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter=apprisk-frontend dev",
+    "build": "pnpm --filter=apprisk-frontend build",
+    "start": "pnpm --filter=apprisk-frontend start",
+    "lint": "pnpm --filter=apprisk-frontend lint",
+    "dev:frontend": "pnpm --filter=apprisk-frontend dev",
+    "build:frontend": "pnpm --filter=apprisk-frontend build",
+    "start:frontend": "pnpm --filter=apprisk-frontend start",
+    "lint:frontend": "pnpm --filter=apprisk-frontend lint",
+    "dev:backend": "pnpm --filter=apprisk-backend dev",
+    "build:backend": "pnpm --filter=apprisk-backend build",
+    "dev:all": "pnpm dev:frontend & pnpm dev:backend",
+    "install:all": "pnpm install --recursive",
+    "migrate:backend": "pnpm --filter=apprisk-backend migrate"
+  },
+  "workspaces": {
+    "packages": [
+      "frontend",
+      "backend"
+    ]
+  }
+}
